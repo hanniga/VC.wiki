@@ -65,3 +65,5 @@ I'm starting to do write the functions of the application.
 29-30/1/2017 – Due to the requirement of Dr. Reuven, the manager of the projects, I started to write this calendar and tried to remember what I did and when. Until then I used the trello calendar.
 # February:
 7/2/2017 – I ended writing this calendar, and I fixed the prototype document.
+
+12/2/2017 - I added a description of the application and screenshots to the prototype document.
