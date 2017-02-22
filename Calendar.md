@@ -67,3 +67,5 @@ I'm starting to do write the functions of the application.
 7/2/2017 – I ended writing this calendar, and I fixed the prototype document.
 
 12/2/2017 - I added a description of the application and screenshots to the prototype document.
+
+22/2/2017 - I added a setting system page
