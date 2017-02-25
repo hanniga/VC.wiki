@@ -69,3 +69,5 @@ I'm starting to do write the functions of the application.
 12/2/2017 - I added a description of the application and screenshots to the prototype document.
 
 22/2/2017 - I added a setting system page
+
+25/2/2017 - I added an option to open pdf files that contains instructions for setting up a system 
