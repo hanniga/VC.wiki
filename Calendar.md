@@ -73,3 +73,5 @@ I'm starting to do write the functions of the application.
 25/2/2017 - I added an option to open pdf files that contains instructions for setting up a system 
 # March:
 2/3/2017 - I fixed the delete masseges, and I sorted the conferences list by date.
+
+3-4/3/2017 - I added an option to delete pdf files for users and managments
