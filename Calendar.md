@@ -75,3 +75,7 @@ I'm starting to do write the functions of the application.
 2/3/2017 - I fixed the delete masseges, and I sorted the conferences list by date.
 
 3-4/3/2017 - I added an option to delete pdf files for users and managments
+
+15/3/2017 - I added a faults common page for managers and users. 
+The managers can delete, view and add new files (with new problems and solutions).
+The users can only view the files (with problems and solutions).
