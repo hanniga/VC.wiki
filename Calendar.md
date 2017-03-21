@@ -79,3 +79,7 @@ I'm starting to do write the functions of the application.
 15/3/2017 - I added a faults common page for managers and users. 
 The managers can delete, view and add new files (with new problems and solutions).
 The users can only view the files (with problems and solutions).
+
+19-21/3/2017 - I added a contact us page, 
+that the user can call the managers to their phone or to their office.
+I added a label to add a conference page and a contact us page.
