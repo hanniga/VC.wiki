@@ -83,3 +83,9 @@ The users can only view the files (with problems and solutions).
 19-21/3/2017 - I added a contact us page, 
 that the user can call the managers to their phone or to their office.
 I added a label to add a conference page and a contact us page.
+
+28-30/3/2017 - I added a settings page.
+For the managers - they can view their private details, they can change their password and they can change the system settings.
+For the users - they can view their private details and they can change their password
+I also did the design of the main page for users and managers.
+
