@@ -88,4 +88,12 @@ I added a label to add a conference page and a contact us page.
 For the managers - they can view their private details, they can change their password and they can change the system settings.
 For the users - they can view their private details and they can change their password
 I also did the design of the main page for users and managers.
+# April:
+2/4/2017 - I did a conversation with the client - i presented my progress and we discussed about what i need to do next.
 
+18-20/4/2017 - i did the design of the menu icons, and i cancelled the screen rotation , i started to add the notifications before the conversations begin.
+in addition, i met with the academic guide about the next step - the build step , and presented him what i did so far.
+
+21/4/2017 - i sent the academic guide (Mr. Roger) the build report.
+
+23/4/2017 - i got his approval and i submitted the file.
