@@ -113,7 +113,7 @@ in addition, i met with the academic guide about the next step - the build step 
 22/5/2017 - adding notifications to chats
 
 29/5/2017 - starting of the design for the app, designed the adding meeting page, and the meeting page for the admins.
-
+# June:
 5/6/2017 - meeting with the acadmic guide about the final submission. fixed period reports, designed the add a meeting page, designed the checking reports page, system setup page, and mmeting list page.
 
 6/6/2017 - spoke with the client about the remarks from the meeting.
