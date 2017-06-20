@@ -116,13 +116,19 @@ in addition, i met with the academic guide about the next step - the build step 
 
 5/6/2017 - meeting with the acadmic guide about the final submission. fixed period reports, designed the add a meeting page, designed the checking reports page, system setup page, and mmeting list page.
 
+6/6/2017 - spoke with the client about the remarks from the meeting.
+
 7/6/2017 - icons design, adding report page design, period reports design
 
 8/6/2017 - adding a user and a meeting design
 
-12/6/2017 - meeting list design, fixed a coonection issue, starting the seetings page design, fixed the notification for the participants, added a new background for the design and new buttons.
+12/6/2017 - meeting's list design, fixed a coonection issue, starting the seetings page design, fixed the notification for the participants, added a new background for the design and new buttons.
 
 13/6/2017 - fixed a connection issue.
+
+15/6/2017 - sent the project's video and report for approval.
+
+16/6/2017 - got the academic guide's remarks and fixed the report.
 
 18/6/2017 - fixed the design, bugs fix for removing a meeting and the room's name.
 
