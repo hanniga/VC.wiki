@@ -91,9 +91,41 @@ I also did the design of the main page for users and managers.
 # April:
 2/4/2017 - I did a conversation with the client - i presented my progress and we discussed about what i need to do next.
 
-18-20/4/2017 - i did the design of the menu icons, and i cancelled the screen rotation , i started to add the notifications before the conversations begin.
+18-20/4/2017 - I did the design of the menu icons, and i cancelled the screen rotation , i started to add the notifications before the conversations begin.
 in addition, i met with the academic guide about the next step - the build step , and presented him what i did so far.
 
-21/4/2017 - i sent the academic guide (Mr. Roger) the build report.
+21/4/2017 - I sent the academic guide (Mr. Roger) the build report.
 
-23/4/2017 - i got his approval and i submitted the file.
+23/4/2017 - I got his approval and i submitted the file.
+
+26-27/4/2017 - I fixed the alarm, and I fixed the automatic connection.
+# May:
+8/5/2017 - fixed the display button for the notifications
+
+14/5/2017 - adding each user's notification status in the database, fixed the meeting info page, and fixed the daily reports page.
+
+15/5/2017 - adding participants fixed by the changes, adding meeting adds also the meeting's manager to the DB, fixed the notifications.
+
+17/5/2017 - displays if there is a notification for the participants.
+
+18/5/2017 - adding chat to each meeting
+
+22/5/2017 - adding notifications to chats
+
+29/5/2017 - starting of the design for the app, designed the adding meeting page, and the meeting page for the admins.
+
+5/6/2017 - meeting with the acadmic guide about the final submission. fixed period reports, designed the add a meeting page, designed the checking reports page, system setup page, and mmeting list page.
+
+7/6/2017 - icons design, adding report page design, period reports design
+
+8/6/2017 - adding a user and a meeting design
+
+12/6/2017 - meeting list design, fixed a coonection issue, starting the seetings page design, fixed the notification for the participants, added a new background for the design and new buttons.
+
+13/6/2017 - fixed a connection issue.
+
+18/6/2017 - fixed the design, bugs fix for removing a meeting and the room's name.
+
+19/6/2017 - fixed the meetings list display after removing a meeting.
+
+20/6/2017 - final record of the project's video after fixing the academic's guide remarks.
